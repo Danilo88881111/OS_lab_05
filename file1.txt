@@ -1,0 +1,5 @@
+Hello World
+Linux is an operating system
+I study programming
+Ubuntu is a Linux distribution
+Goodbye

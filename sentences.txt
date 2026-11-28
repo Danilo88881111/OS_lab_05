@@ -1,0 +1,59 @@
+1. I usually wake up early in the morning.
+Я зазвичай прокидаюся рано вранці.
+
+2. My friend lives in a small town.
+Мій друг живе в маленькому місті.
+
+3. We are learning how to use Linux.
+Ми вчимося користуватися Linux.
+
+4. I enjoy reading books in my free time.
+Мені подобається читати книги у вільний час.
+
+5. She goes to university every day.
+Вона щодня ходить до університету.
+
+6. They visited a museum last weekend.
+Вони відвідали музей минулими вихідними.
+
+7. My computer works very well.
+Мій комп'ютер працює дуже добре.
+
+8. I would like to become a programmer.
+Я хотів би стати програмістом.
+
+9. Learning English is important for my future.
+Вивчення англійської мови важливе для мого майбутнього.
+
+10. We often travel by bus.
+Ми часто подорожуємо автобусом.
+
+11. He is preparing for an important exam.
+Він готується до важливого іспиту.
+
+12. I have already finished my homework.
+Я вже закінчив домашнє завдання.
+
+13. The weather was colder yesterday.
+Учора погода була холоднішою.
+
+14. My parents enjoy walking in the park.
+Моїм батькам подобається гуляти в парку.
+
+15. You should drink more water.
+Тобі слід пити більше води.
+
+16. Technology makes our lives easier.
+Технології полегшують наше життя.
+
+17. I am interested in computer science.
+Я цікавлюся комп'ютерними науками.
+
+18. We need to solve this problem together.
+Нам потрібно вирішити цю проблему разом.
+
+19. She will start a new project tomorrow.
+Вона розпочне новий проєкт завтра.
+
+20. Practice helps us improve our skills.
+Практика допомагає нам покращувати наші навички.

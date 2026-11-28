@@ -1,0 +1,6 @@
+Hello World
+Windows is an operating system
+I study programming
+Ubuntu is a Linux distribution
+See you later
+Additional line

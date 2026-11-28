@@ -1,0 +1,5 @@
+*.o
+/myclock
+/print_program
+/read_file
+/compare
